@@ -94,5 +94,3 @@
 </picture>
 
 [个人小站](https://ronnyma-67.github.io/RonnyMa/) · [GitHub 项目仓库](https://github.com/RonnyMa-67/RonnyMa)
-
-<sub>Impact-Site-Verification: 145b7ad4-be0a-4d96-ac06-b4b62d4f2d52</sub>
